@@ -1,0 +1,12 @@
+$ kubectl -n stockflow get hpa,pods
+NAME                                            REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/stockflow   Deployment/stockflow   cpu: 7%/60%   1         3         3          12d
+
+NAME                                     READY   STATUS    RESTARTS        AGE
+pod/stockflow-6456cbf7b8-vnbb6           1/1     Running   1 (3m58s ago)   12d
+pod/stockflow-postgres-b6fd75778-fhk86   1/1     Running   1 (3m58s ago)   12d
+
+$ kubectl -n stockflow top pods
+NAME                                 CPU(cores)   MEMORY(bytes)   
+stockflow-6456cbf7b8-vnbb6           999m         402Mi           
+stockflow-postgres-b6fd75778-fhk86   15m          63Mi            

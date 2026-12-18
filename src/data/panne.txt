@@ -1,0 +1,9 @@
+$ kubectl -n stockflow scale deploy/stockflow --replicas=0   # panne simulee
+deployment.apps/stockflow scaled
+
+$ kubectl -n stockflow scale deploy/stockflow --replicas=1   # retablissement
+deployment.apps/stockflow scaled
+Waiting for deployment "stockflow" rollout to finish: 0 of 1 updated replicas are available...
+deployment "stockflow" successfully rolled out
+NAME                         READY   STATUS    RESTARTS   AGE
+stockflow-6456cbf7b8-l7bxk   1/1     Running   0          41s

@@ -1,0 +1,512 @@
+[
+ {
+  "key": "SAD-30",
+  "type": "Task",
+  "summary": "TECH-01 - Concevoir et créer le schéma de base de données",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "14/Nov/26 5:12 PM"
+ },
+ {
+  "key": "SAD-26",
+  "type": "Task",
+  "summary": "US-26 - Résoudre une alerte",
+  "assignee": "wissal elmessadi",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "22/Nov/26 2:53 PM"
+ },
+ {
+  "key": "SAD-25",
+  "type": "Task",
+  "summary": "US-25 - Consulter les alertes",
+  "assignee": "Anass",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "21/Nov/26 11:48 PM"
+ },
+ {
+  "key": "SAD-39",
+  "type": "Task",
+  "summary": "US-31 - Exporter la liste des fournisseurs en CSV",
+  "assignee": "Anass",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "21/Nov/26 11:47 PM"
+ },
+ {
+  "key": "SAD-40",
+  "type": "Task",
+  "summary": "US-32 - Exporter l'historique des mouvements de stock en CSV",
+  "assignee": "Anass",
+  "priority": "High",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "21/Nov/26 11:47 PM"
+ },
+ {
+  "key": "SAD-48",
+  "type": "Bug",
+  "summary": "Les alertes de stock ne sont levées que par un mouvement de stock",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "High",
+  "status": "Done",
+  "created": "21/Nov/26 10:29 PM",
+  "updated": "21/Nov/26 11:29 PM"
+ },
+ {
+  "key": "SAD-17",
+  "type": "Task",
+  "summary": "US-17 - Consulter l'historique des mouvements",
+  "assignee": "Anass",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "21/Nov/26 2:38 PM"
+ },
+ {
+  "key": "SAD-46",
+  "type": "Task",
+  "summary": "US-38 - Tracer les exports réalisés",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "20/Nov/26 11:17 PM"
+ },
+ {
+  "key": "SAD-42",
+  "type": "Task",
+  "summary": "US-34 - Exporter le détail d'une commande en CSV",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "20/Nov/26 3:45 PM"
+ },
+ {
+  "key": "SAD-24",
+  "type": "Task",
+  "summary": "US-24 - Déclencher automatiquement une alerte de stock faible",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "20/Nov/26 3:23 PM"
+ },
+ {
+  "key": "SAD-41",
+  "type": "Task",
+  "summary": "US-33 - Exporter la liste des commandes en CSV",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "High",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "20/Nov/26 2:28 PM"
+ },
+ {
+  "key": "SAD-22",
+  "type": "Task",
+  "summary": "US-22 - Annuler une commande",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "19/Nov/26 11:30 PM"
+ },
+ {
+  "key": "SAD-20",
+  "type": "Task",
+  "summary": "US-20 - Valider une commande",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "19/Nov/26 3:40 PM"
+ },
+ {
+  "key": "SAD-21",
+  "type": "Task",
+  "summary": "US-21 - Réceptionner une commande",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "19/Nov/26 5:11 PM"
+ },
+ {
+  "key": "SAD-19",
+  "type": "Task",
+  "summary": "US-19 - Modifier une commande en attente",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "18/Nov/26 2:24 PM"
+ },
+ {
+  "key": "SAD-18",
+  "type": "Task",
+  "summary": "US-18 - Créer une commande fournisseur",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "18/Nov/26 1:55 PM"
+ },
+ {
+  "key": "SAD-23",
+  "type": "Task",
+  "summary": "US-23 - Suivre et filtrer les commandes",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "16/Nov/26 10:14 PM"
+ },
+ {
+  "key": "SAD-31",
+  "type": "Task",
+  "summary": "TECH-02 - Mettre en place l'architecture et la structure du projet",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "14/Nov/26 8:31 PM"
+ },
+ {
+  "key": "SAD-44",
+  "type": "Task",
+  "summary": "US-36 - Exporter la liste des utilisateurs en CSV",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Low",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "19/Nov/26 11:31 PM"
+ },
+ {
+  "key": "SAD-2",
+  "type": "Task",
+  "summary": "US-02 - S'authentifier avec email et mot de passe",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "20/Nov/26 2:07 PM"
+ },
+ {
+  "key": "SAD-32",
+  "type": "Task",
+  "summary": "TECH-03 - Développer la couche d'accès aux données",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "14/Nov/26 9:28 PM"
+ },
+ {
+  "key": "SAD-1",
+  "type": "Task",
+  "summary": "US-01 - Gérer les comptes utilisateurs et les rôles",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "14/Nov/26 9:28 PM"
+ },
+ {
+  "key": "SAD-3",
+  "type": "Task",
+  "summary": "US-03 - Se déconnecter et expirer la session",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "14/Nov/26 9:28 PM"
+ },
+ {
+  "key": "SAD-4",
+  "type": "Task",
+  "summary": "US-04 - Réinitialiser son mot de passe",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "19/Nov/26 3:31 PM"
+ },
+ {
+  "key": "SAD-5",
+  "type": "Task",
+  "summary": "US-05 - Restreindre l'accès selon le rôle",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "14/Nov/26 9:28 PM"
+ },
+ {
+  "key": "SAD-37",
+  "type": "Task",
+  "summary": "TECH-08 - Mettre en place le service générique d'export CSV",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "High",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "19/Nov/26 4:17 PM"
+ },
+ {
+  "key": "SAD-8",
+  "type": "Task",
+  "summary": "US-08 - Archiver un produit",
+  "assignee": "wissal elmessadi",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "19/Nov/26 5:54 PM"
+ },
+ {
+  "key": "SAD-10",
+  "type": "Task",
+  "summary": "US-10 - Consulter la fiche détaillée d'un produit",
+  "assignee": "wissal elmessadi",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "20/Nov/26 2:11 PM"
+ },
+ {
+  "key": "SAD-38",
+  "type": "Task",
+  "summary": "US-30 - Exporter la liste des produits en CSV",
+  "assignee": "wissal elmessadi",
+  "priority": "High",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "19/Nov/26 11:31 PM"
+ },
+ {
+  "key": "SAD-6",
+  "type": "Task",
+  "summary": "US-06 - Ajouter un produit",
+  "assignee": "wissal elmessadi",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "17/Nov/26 1:54 PM"
+ },
+ {
+  "key": "SAD-9",
+  "type": "Task",
+  "summary": "US-09 - Consulter et rechercher les produits",
+  "assignee": "wissal elmessadi",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "16/Nov/26 8:08 PM"
+ },
+ {
+  "key": "SAD-7",
+  "type": "Task",
+  "summary": "US-07 - Modifier un produit",
+  "assignee": "wissal elmessadi",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "18/Nov/26 2:02 PM"
+ },
+ {
+  "key": "SAD-12",
+  "type": "Task",
+  "summary": "US-12 - Modifier ou archiver un fournisseur",
+  "assignee": "Anass",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "20/Nov/26 2:13 PM"
+ },
+ {
+  "key": "SAD-16",
+  "type": "Task",
+  "summary": "US-16 - Effectuer un ajustement d'inventaire",
+  "assignee": "Anass",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "20/Nov/26 2:13 PM"
+ },
+ {
+  "key": "SAD-11",
+  "type": "Task",
+  "summary": "US-11 - Ajouter un fournisseur",
+  "assignee": "Anass",
+  "priority": "High",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "16/Nov/26 10:14 PM"
+ },
+ {
+  "key": "SAD-13",
+  "type": "Task",
+  "summary": "US-13 - Consulter la liste des fournisseurs et leurs produits",
+  "assignee": "Anass",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "18/Nov/26 10:14 PM"
+ },
+ {
+  "key": "SAD-14",
+  "type": "Task",
+  "summary": "US-14 - Enregistrer une entrée de stock",
+  "assignee": "Anass",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "19/Nov/26 9:41 AM"
+ },
+ {
+  "key": "SAD-15",
+  "type": "Task",
+  "summary": "US-15 - Enregistrer une sortie de stock",
+  "assignee": "Anass",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "19/Nov/26 9:42 AM"
+ },
+ {
+  "key": "SAD-45",
+  "type": "Task",
+  "summary": "US-37 - Exporter les indicateurs du tableau de bord en CSV",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Low",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "21/Nov/26 11:29 PM"
+ },
+ {
+  "key": "SAD-43",
+  "type": "Task",
+  "summary": "US-35 - Exporter la liste des alertes en CSV",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "14/Nov/26 9:55 PM",
+  "updated": "21/Nov/26 11:29 PM"
+ },
+ {
+  "key": "SAD-28",
+  "type": "Task",
+  "summary": "US-28 - Afficher un tableau de bord",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Medium",
+  "status": "Done",
+  "created": "10/Nov/26 5:35 PM",
+  "updated": "21/Nov/26 4:04 AM"
+ },
+ {
+  "key": "SAD-57",
+  "type": "Task",
+  "summary": "TEST-03 - Fiabiliser les tests et le pipeline CI/CD Authentification et Utilisateurs",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "23/Nov/26 3:38 PM",
+  "updated": "29/Nov/26 2:38 PM"
+ },
+ {
+  "key": "SAD-54",
+  "type": "Task",
+  "summary": "TEST-00 - Préparer l'environnement de recette blitz.cloud et le premier pipeline GitHub Actions",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Highest",
+  "status": "Done",
+  "created": "23/Nov/26 3:38 PM",
+  "updated": "24/Nov/26 3:25 PM"
+ },
+ {
+  "key": "SAD-58",
+  "type": "Task",
+  "summary": "TEST-04 - Fiabiliser les tests et le pipeline CI/CD Commandes, Pilotage et Exports",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "High",
+  "status": "Done",
+  "created": "23/Nov/26 3:38 PM",
+  "updated": "25/Nov/26 11:55 PM"
+ },
+ {
+  "key": "SAD-55",
+  "type": "Task",
+  "summary": "TEST-01 - Fiabiliser les tests et le pipeline CI/CD Catalogue Produits et Fournisseurs",
+  "assignee": "wissal elmessadi",
+  "priority": "High",
+  "status": "Done",
+  "created": "23/Nov/26 3:38 PM",
+  "updated": "29/Nov/26 3:11 PM"
+ },
+ {
+  "key": "SAD-56",
+  "type": "Task",
+  "summary": "TEST-02 - Fiabiliser les tests et le pipeline CI/CD Mouvements de stock et Alertes",
+  "assignee": "Anass",
+  "priority": "High",
+  "status": "Done",
+  "created": "23/Nov/26 3:38 PM",
+  "updated": "25/Nov/26 11:13 PM"
+ },
+ {
+  "key": "SAD-59",
+  "type": "Task",
+  "summary": "[S3-00] Tâche 0 - Installation et configuration (instrumentation + socle)",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "Highest",
+  "status": "In Review",
+  "created": "30/Nov/26 11:17 PM",
+  "updated": "02/Dec/26 1:13 PM"
+ },
+ {
+  "key": "SAD-60",
+  "type": "Story",
+  "summary": "[S3-01] Orchestration Kubernetes / Minikube (HPA, self-healing, rolling update)",
+  "assignee": "SALAHEDDINE CHOUIREF",
+  "priority": "High",
+  "status": "In Progress",
+  "created": "30/Nov/26 11:17 PM",
+  "updated": "02/Dec/26 1:13 PM"
+ },
+ {
+  "key": "SAD-61",
+  "type": "Story",
+  "summary": "[S3-02] Qualité et couverture SonarQube + JaCoCo",
+  "assignee": "wissal elmessadi",
+  "priority": "High",
+  "status": "In Review",
+  "created": "30/Nov/26 11:17 PM",
+  "updated": "04/Dec/26 11:26 PM"
+ },
+ {
+  "key": "SAD-62",
+  "type": "Story",
+  "summary": "[S3-03] Supervision Prometheus (cibles, PromQL, alertes)",
+  "assignee": "Anass",
+  "priority": "High",
+  "status": "To Do",
+  "created": "30/Nov/26 11:17 PM",
+  "updated": "02/Dec/26 12:45 PM"
+ },
+ {
+  "key": "SAD-63",
+  "type": "Story",
+  "summary": "[S3-04] Tableaux de bord et alerting Grafana",
+  "assignee": "Salaheddine BENCHRAA",
+  "priority": "High",
+  "status": "To Do",
+  "created": "30/Nov/26 11:17 PM",
+  "updated": "02/Dec/26 12:46 PM"
+ }
+]

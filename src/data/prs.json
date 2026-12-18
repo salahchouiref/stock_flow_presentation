@@ -1,0 +1,222 @@
+[
+ {
+  "date": "2026-11-14",
+  "pr": 2,
+  "branch": "develop"
+ },
+ {
+  "date": "2026-11-16",
+  "pr": 4,
+  "branch": "feature/sad-11-add-supplier"
+ },
+ {
+  "date": "2026-11-16",
+  "pr": 5,
+  "branch": "feature/liste-recherche-produits"
+ },
+ {
+  "date": "2026-11-16",
+  "pr": 6,
+  "branch": "feature/suivi-filtrer-commandes"
+ },
+ {
+  "date": "2026-11-16",
+  "pr": 8,
+  "branch": "feature/sad-13-supplier-directory"
+ },
+ {
+  "date": "2026-11-16",
+  "pr": 7,
+  "branch": "fix/sad-11-supplier-review"
+ },
+ {
+  "date": "2026-11-17",
+  "pr": 9,
+  "branch": "feature/ajout-produit"
+ },
+ {
+  "date": "2026-11-17",
+  "pr": 10,
+  "branch": "feature/us-18-creer-commande"
+ },
+ {
+  "date": "2026-11-18",
+  "pr": 11,
+  "branch": "feature/modification-produit"
+ },
+ {
+  "date": "2026-11-18",
+  "pr": 12,
+  "branch": "feature/us-19-modifier-commande"
+ },
+ {
+  "date": "2026-11-18",
+  "pr": 13,
+  "branch": "hotfix/commandes-statut-validee"
+ },
+ {
+  "date": "2026-11-19",
+  "pr": 17,
+  "branch": "feature/us-20-valider-commande"
+ },
+ {
+  "date": "2026-11-19",
+  "pr": 14,
+  "branch": "feature/archivage-produit"
+ },
+ {
+  "date": "2026-11-19",
+  "pr": 15,
+  "branch": "feature/sad-14-stock-entry"
+ },
+ {
+  "date": "2026-11-19",
+  "pr": 18,
+  "branch": "feature/SAD-37-export-csv"
+ },
+ {
+  "date": "2026-11-19",
+  "pr": 19,
+  "branch": "feature/reception-commande-validee"
+ },
+ {
+  "date": "2026-11-19",
+  "pr": 21,
+  "branch": "feature/SAD-44-export-utilisateurs"
+ },
+ {
+  "date": "2026-11-19",
+  "pr": 20,
+  "branch": "feature/export-produits-csv"
+ },
+ {
+  "date": "2026-11-19",
+  "pr": 22,
+  "branch": "feature/annulation-commande"
+ },
+ {
+  "date": "2026-11-20",
+  "pr": 23,
+  "branch": "feature/fiche-produit"
+ },
+ {
+  "date": "2026-11-20",
+  "pr": 24,
+  "branch": "feature/export-commandes-fournisseurs"
+ },
+ {
+  "date": "2026-11-20",
+  "pr": 25,
+  "branch": "feature/alerte-stock-seuil"
+ },
+ {
+  "date": "2026-11-20",
+  "pr": 26,
+  "branch": "feature/export-detail-commande"
+ },
+ {
+  "date": "2026-11-20",
+  "pr": 27,
+  "branch": "feature/sad-17-movement-history"
+ },
+ {
+  "date": "2026-11-20",
+  "pr": 28,
+  "branch": "feature/journal-exports"
+ },
+ {
+  "date": "2026-11-20",
+  "pr": 29,
+  "branch": "hotfix/mouvements-stock-ui"
+ },
+ {
+  "date": "2026-11-21",
+  "pr": 30,
+  "branch": "hotfix/accent-reception-commande"
+ },
+ {
+  "date": "2026-11-21",
+  "pr": 31,
+  "branch": "feature/SAD-28-tableau-de-bord"
+ },
+ {
+  "date": "2026-11-21",
+  "pr": 33,
+  "branch": "fix/SAD-48-declenchement-alertes"
+ },
+ {
+  "date": "2026-11-21",
+  "pr": 32,
+  "branch": "feature/SAD-45-export-indicateurs"
+ },
+ {
+  "date": "2026-11-21",
+  "pr": 34,
+  "branch": "hotfix/alerte-stock-constructeur"
+ },
+ {
+  "date": "2026-11-21",
+  "pr": 35,
+  "branch": "feature/sad-39-supplier-csv"
+ },
+ {
+  "date": "2026-11-23",
+  "pr": 36,
+  "branch": "setup/zero_deployment"
+ },
+ {
+  "date": "2026-11-23",
+  "pr": 37,
+  "branch": "setup/pipeline_ci"
+ },
+ {
+  "date": "2026-11-23",
+  "pr": 38,
+  "branch": "hotfix/alerte-startup-duplicate"
+ },
+ {
+  "date": "2026-11-25",
+  "pr": 39,
+  "branch": "feature/sad-56-stock-alerts-quality"
+ },
+ {
+  "date": "2026-11-25",
+  "pr": 40,
+  "branch": "test/TEST-04-qualite-commandes-pilotage-exports"
+ },
+ {
+  "date": "2026-11-25",
+  "pr": 41,
+  "branch": "hotfix/pipeline-sans-deploiement-blitz"
+ },
+ {
+  "date": "2026-11-29",
+  "pr": 42,
+  "branch": "test/SAD-57-qualite-authentification"
+ },
+ {
+  "date": "2026-11-29",
+  "pr": 44,
+  "branch": "test/TEST-01-qualite-catalogue"
+ },
+ {
+  "date": "2026-12-02",
+  "pr": 45,
+  "branch": "setup/s3-00-config"
+ },
+ {
+  "date": "2026-12-05",
+  "pr": 46,
+  "branch": "feature/s3-01-minikube"
+ },
+ {
+  "date": "2026-12-08",
+  "pr": 47,
+  "branch": "feature/SAD-63-grafana"
+ },
+ {
+  "date": "2026-12-08",
+  "pr": 48,
+  "branch": "feature/s3-03-prometheus"
+ }
+]

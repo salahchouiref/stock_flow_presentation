@@ -1,0 +1,14 @@
+$ kubectl -n stockflow get pods -l app=stockflow
+NAME                         READY   STATUS    RESTARTS        AGE
+stockflow-6456cbf7b8-b9ptk   1/1     Running   0               4m8s
+stockflow-6456cbf7b8-l85l6   1/1     Running   0               4m8s
+stockflow-6456cbf7b8-vnbb6   1/1     Running   1 (8m15s ago)   13d
+
+$ kubectl -n stockflow delete pod stockflow-6456cbf7b8-b9ptk
+pod "stockflow-6456cbf7b8-b9ptk" deleted from stockflow namespace
+
+$ kubectl -n stockflow get pods -l app=stockflow
+NAME                         READY   STATUS    RESTARTS        AGE
+stockflow-6456cbf7b8-5mt4p   0/1     Running   0               3s
+stockflow-6456cbf7b8-l85l6   1/1     Running   0               4m11s
+stockflow-6456cbf7b8-vnbb6   1/1     Running   1 (8m18s ago)   13d

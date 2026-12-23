@@ -1,14 +1,21 @@
-import { useCallback, useEffect, useLayoutEffect, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
-import { ChevronLeft, ChevronRight, LayoutGrid, Maximize } from 'lucide-react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { AnimatePresence, MotionConfig, motion } from 'framer-motion'
+import { ChevronLeft, ChevronRight, LayoutGrid, Maximize, X } from 'lucide-react'
 import { SLIDES } from './slides.jsx'
 import { ZoomCtx, Avatar } from './components.jsx'
 import { TEAM } from './team.js'
 
-function useScale() {
-  const [s, setS] = useState(1)
+/* Grand écran : canevas d'au moins 1600x900 mis à l'échelle, qui s'étire pour remplir l'écran
+   (16:9, 16:10, 4:3...). En dessous de 65 %, le texte deviendrait illisible : mode compact. */
+const measure = () => {
+  const w = window.innerWidth, h = window.innerHeight
+  const scale = Math.min(w / 1600, h / 900)
+  return { scale, compact: scale < 0.65, w: Math.min(w / scale, 2000), h: Math.min(h / scale, 1000) }
+}
+function useLayout() {
+  const [s, setS] = useState(measure)
   useLayoutEffect(() => {
-    const f = () => setS(Math.min(window.innerWidth / 1600, window.innerHeight / 900))
+    const f = () => setS(measure())
     f(); window.addEventListener('resize', f)
     return () => window.removeEventListener('resize', f)
   }, [])
@@ -25,7 +32,8 @@ export default function App() {
   const [dir, setDir] = useState(1)
   const [zoom, setZoom] = useState(null)
   const [overview, setOverview] = useState(false)
-  const scale = useScale()
+  const { scale, compact, w, h } = useLayout()
+  const touch = useRef(null)
 
   const go = useCallback((n) => {
     setIdx((cur) => {
@@ -56,18 +64,33 @@ export default function App() {
     return () => window.removeEventListener('keydown', onKey)
   }, [idx, zoom, go])
 
+  // Glissement horizontal du doigt, sauf dans une zone qui défile elle-même
+  const onTouchStart = (e) => {
+    const t = e.touches[0]
+    touch.current = e.touches.length === 1 && !e.target.closest('.term, .git-scroll') ? { x: t.clientX, y: t.clientY } : null
+  }
+  const onTouchEnd = (e) => {
+    if (!touch.current) return
+    const t = e.changedTouches[0]
+    const dx = t.clientX - touch.current.x, dy = t.clientY - touch.current.y
+    touch.current = null
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) go(idx + (dx < 0 ? 1 : -1))
+  }
+
   const slide = SLIDES[idx]
   const Comp = slide.render
   const speaker = slide.speaker && TEAM[slide.speaker]
 
   return (
+    <MotionConfig reducedMotion="user">
     <ZoomCtx.Provider value={setZoom}>
-      <div className="stage">
-        <div className="canvas" style={{ transform: `scale(${scale})`, '--accent': speaker?.color || '#38bdf8' }}>
+      <div className={`stage ${compact ? 'compact' : ''}`}>
+        <div className="canvas" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}
+          style={{ ...(compact ? {} : { width: w, height: h, transform: `scale(${scale})` }), '--accent': speaker?.color || '#38bdf8' }}>
           <div className="grid-bg" />
           <div className="topbar">
             <div className="brand"><span className="logo-dot">S</span>StockFlow · Projet DevOps</div>
-            <div>{slide.section}</div>
+            <div className="section">{slide.section}</div>
           </div>
 
           <AnimatePresence mode="wait" custom={dir}>
@@ -90,7 +113,7 @@ export default function App() {
                 <motion.span key={slide.speaker} className="speaker-chip" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
                   <Avatar id={slide.speaker} />
                   <span>{speaker.name}</span>
-                  <span className="dim">· {speaker.role}</span>
+                  <span className="dim role">· {speaker.role}</span>
                 </motion.span>
               ) : (
                 <span className="speaker-chip" style={{ paddingLeft: 14 }}>Toute l'équipe</span>
@@ -102,7 +125,7 @@ export default function App() {
                 <button onClick={() => go(idx - 1)} aria-label="Précédente"><ChevronLeft size={18} /></button>
                 <button onClick={() => go(idx + 1)} aria-label="Suivante"><ChevronRight size={18} /></button>
                 <button onClick={() => setOverview(true)} aria-label="Vue d'ensemble"><LayoutGrid size={16} /></button>
-                <button onClick={() => document.documentElement.requestFullscreen?.()} aria-label="Plein écran"><Maximize size={16} /></button>
+                <button className="full" onClick={() => document.documentElement.requestFullscreen?.()} aria-label="Plein écran"><Maximize size={16} /></button>
               </div>
             </div>
           </div>
@@ -123,14 +146,15 @@ export default function App() {
         <AnimatePresence>
           {overview && (
             <motion.div className="overview" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-              <h2>Vue d'ensemble <span className="dim" style={{ fontSize: 14, fontWeight: 400 }}>— <kbd>O</kbd> ou <kbd>Échap</kbd> pour fermer</span></h2>
+              <div className="head"><h2>Vue d'ensemble <span className="dim" style={{ fontSize: 16, fontWeight: 400 }}>— <kbd>O</kbd> ou <kbd>Échap</kbd> pour fermer</span></h2>
+                <button className="icon-btn" onClick={() => setOverview(false)} aria-label="Fermer"><X size={20} /></button></div>
               <div className="grid">
                 {SLIDES.map((s, i) => (
                   <div key={i} className={`item ${i === idx ? 'on' : ''}`} onClick={() => { go(i); setOverview(false) }}
                     style={s.speaker ? { borderLeft: `3px solid ${TEAM[s.speaker].color}` } : undefined}>
                     <span className="n">{String(i + 1).padStart(2, '0')} · {s.section}</span>
                     <span className="t">{s.title}</span>
-                    {s.speaker && <span className="dim" style={{ fontSize: 12 }}>{TEAM[s.speaker].name}</span>}
+                    {s.speaker && <span className="dim" style={{ fontSize: 14 }}>{TEAM[s.speaker].name}</span>}
                   </div>
                 ))}
               </div>
@@ -140,5 +164,6 @@ export default function App() {
         {idx === 0 && <div className="hint"><kbd>←</kbd> <kbd>→</kbd> naviguer · <kbd>O</kbd> sommaire · <kbd>F</kbd> plein écran · clic sur une capture pour zoomer</div>}
       </div>
     </ZoomCtx.Provider>
+    </MotionConfig>
   )
 }

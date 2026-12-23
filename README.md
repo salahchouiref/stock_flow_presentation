@@ -10,6 +10,7 @@ npm run dev        # http://localhost:5180
 ```
 
 Navigation : `←` `→` (ou espace), `O` sommaire, `F` plein écran, clic sur une capture pour zoomer.
+Sur tablette et téléphone, chaque diapositive défile verticalement et un glissement horizontal passe à la suivante.
 Chaque diapositive a son ancre (`#1` … `#27`).
 
 ## Déployer (Vercel)

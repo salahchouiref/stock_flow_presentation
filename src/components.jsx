@@ -96,10 +96,10 @@ export function Stat({ v, l, color, i = 2 }) {
 
 /* ---------- Graphe Git (données réelles : PR fusionnées dans main) ---------- */
 const KIND = {
-  feature: { c: '#38bdf8', l: 'feature/*' },
-  fix: { c: '#f59e0b', l: 'hotfix/* · fix/*' },
-  test: { c: '#f472b6', l: 'test/*' },
-  setup: { c: '#34d399', l: 'setup/* (CI/CD, infra)' },
+  feature: { c: '#38bdf8', l: 'Fonctionnalité' },
+  fix: { c: '#f59e0b', l: 'Correction' },
+  test: { c: '#f472b6', l: 'Tests' },
+  setup: { c: '#34d399', l: 'Pipelines et infrastructure' },
   develop: { c: '#a78bfa', l: 'develop' },
 }
 const kindOf = (b) => b.startsWith('feature') ? (/s3-|SAD-6[23]/.test(b) ? 'setup' : 'feature')
@@ -115,7 +115,7 @@ export function GitGraph() {
   const sprints = [
     { from: '2026-11-10', to: '2026-11-22', l: 'Sprint 1 · Développement', c: '#38bdf8' },
     { from: '2026-11-23', to: '2026-11-30', l: 'Sprint 2 · Tests & pipelines', c: '#f472b6' },
-    { from: '2026-12-01', to: '2026-12-09', l: 'Sprint 3 · DevOps', c: '#34d399' },
+    { from: '2026-12-01', to: '2026-12-09', l: 'Sprint 3', c: '#34d399' },
   ]
   const idx = (d) => prs.findIndex((p) => p.date >= d)
   const range = sprints.map((s) => {
@@ -124,16 +124,17 @@ export function GitGraph() {
   })
   return (
     <div style={{ position: 'relative' }}>
+      <div className="git-scroll">
       <svg viewBox={`0 0 ${W} ${H}`} width="100%" style={{ overflow: 'visible' }}>
         {range.map((s, k) => (
           <g key={k}>
             <rect x={s.xa} y={20} width={s.xb - s.xa} height={H - 40} rx={14} fill={s.c} opacity={0.05} />
-            <text x={s.xa + 12} y={H - 30} fill={s.c} fontSize={14} fontWeight={600}>{s.l}</text>
+            <text x={s.xa + 12} y={H - 30} fill={s.c} fontSize={17} fontWeight={600}>{s.l}</text>
           </g>
         ))}
         <motion.line x1={x0 - 20} x2={x1 + 20} y1={mainY} y2={mainY} stroke="#e8edf7" strokeWidth={3}
           initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1.2 }} />
-        <text x={x0 - 20} y={mainY + 30} fill="#94a0b8" fontSize={13} fontFamily="JetBrains Mono">main</text>
+        <text x={x0 - 20} y={mainY + 30} fill="#b6c1d6" fontSize={16} fontFamily="JetBrains Mono">main</text>
         {prs.map((p, i) => {
           const k = kindOf(p.branch), c = KIND[k].c, y = lanes[i % 3], x = xs(i), xb = x - 22
           return (
@@ -148,17 +149,18 @@ export function GitGraph() {
           )
         })}
       </svg>
+      </div>
       {hover && (
-        <div style={{
+        <div className="git-tip" style={{
           position: 'absolute', left: `${(hover.x / W) * 100}%`, top: 0, transform: 'translate(-50%, -110%)',
           background: '#0e1526', border: `1px solid ${KIND[hover.k].c}`, borderRadius: 10, padding: '8px 12px',
-          fontSize: 13, whiteSpace: 'nowrap', pointerEvents: 'none',
+          fontSize: 17, whiteSpace: 'nowrap', pointerEvents: 'none',
         }}>
           <b>PR #{hover.pr}</b> <span className="mono" style={{ color: KIND[hover.k].c }}>{hover.branch}</span>
           <div className="dim">fusionnée le {hover.date.split('-').reverse().join('/')}</div>
         </div>
       )}
-      <div className="row" style={{ gap: 18, marginTop: 6, flexWrap: 'wrap' }}>
+      <div className="row" style={{ gap: 18, marginTop: 10, flexWrap: 'wrap' }}>
         {Object.values(KIND).map((k) => (
           <span key={k.l} className="tag"><span style={{ width: 10, height: 10, borderRadius: 3, background: k.c }} />{k.l}</span>
         ))}
@@ -194,7 +196,6 @@ export function JiraBacklog() {
             <span style={{ width: 8, height: 8, borderRadius: 4, background: m.color }} />{m.short}
           </Btn>
         ))}
-        <span style={{ width: 16 }} />
         {[0, 1, 2, 3].map((s) => <Btn key={s} on={sp === s} onClick={() => setSp(s)}>{s ? `Sprint ${s}` : 'Tous les sprints'}</Btn>)}
         <span className="tag" style={{ marginLeft: 'auto' }}>{rows.length} tickets</span>
       </div>
